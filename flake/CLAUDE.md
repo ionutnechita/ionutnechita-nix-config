@@ -8,7 +8,7 @@ This repository contains a NixOS configuration for the `ionutnechita-arz2022` sy
 
 #### `configuration.nix`
 The main system configuration file containing:
-- **Hardware Support**: NVIDIA graphics configuration with beta drivers
+- **Hardware Support**: NVIDIA graphics configuration with production drivers
 - **Boot Configuration**: Uses systemd-boot with custom Sunlight kernel and Plymouth boot splash
 - **System Packages**: Essential tools including development utilities (git, nodejs_22, claude-code)
 - **Desktop Environment**: KDE Plasma 6 with SDDM display manager
@@ -18,7 +18,7 @@ The main system configuration file containing:
 
 Key features:
 - Custom kernel from `nur.repos.ionutnechita.linux_sunlight`
-- NVIDIA proprietary drivers with beta package
+- NVIDIA proprietary drivers with the production package
 - Plymouth boot splash with "rog_2" theme (ASUS-specific)
 - Silent boot configuration with 9-second bootloader timeout
 - Development-focused package selection
@@ -75,7 +75,7 @@ Personal Cachix binary cache configuration:
 - **Containers**: Docker and Podman support
 
 ### Graphics & Gaming
-- **GPU**: NVIDIA RTX 3060 with proprietary beta drivers
+- **GPU**: NVIDIA RTX 3060 with proprietary production drivers
 - **Desktop**: KDE Plasma 6 with modern Wayland support
 - **Graphics Stack**: Hardware acceleration enabled
 
