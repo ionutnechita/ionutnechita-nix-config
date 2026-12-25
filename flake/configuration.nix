@@ -56,9 +56,7 @@
     pkg-config
     python3
     remmina
-    (texlive.combine {
-      inherit (texlive) scheme-full;
-    })
+    texliveFull
     unixtools.netstat
     usbutils
     vim
