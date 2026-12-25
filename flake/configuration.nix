@@ -37,7 +37,6 @@
   };
 
   boot.consoleLogLevel = 3;
-  boot.initrd.verbose = false;
   boot.kernel.sysctl = {
     "kernel.sched_child_runs_first" = 1;
   };
