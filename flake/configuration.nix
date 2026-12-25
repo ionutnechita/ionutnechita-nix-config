@@ -47,8 +47,8 @@
     cachix
     claude-code
     dig
-    erlang
-    elixir
+    beamPackages.erlang
+    beamPackages.elixir
     git
     gparted
     htop
