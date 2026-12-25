@@ -61,7 +61,7 @@
     usbutils
     vim
     wget
-    windsurf
+    devin-desktop
   ];
 
   hardware.graphics = {
